@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Virtual Notebook</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #23084f  no-repeat center center fixed;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            margin: 0;
+        }
+        .login {
+            background: white;
+            padding: 2rem;
+            border-radius: 21px;
+            width: 100%; 
+            max-width: 589px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(122, 71, 205, 0.1); 
+        }
+        .form-control {
+            background-color: #d1d5db;
+            border: none;
+            border-radius: 18px;
+            text-align: center;
+        }
+        .btn-custom {
+            background-color: #2b157a;
+            border: none;
+            color: white;
+            padding: 5px 24px;
+        }
+        .btn-custom:hover {
+            background-color: #232b70;
+            color: white;
+        }
+        .badge-label {
+            background: #373535;
+            color: rgb(237, 236, 236);
+            border-radius: 10px;
+            font-size: 0.7rem;
+            padding: 2px 10px;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        .input-group-container {
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login">
+        <h1 class="fw-bold text-secondary mb-4">Login</h1>
+        
+        <form class="user">
+            <div class="input-group-container">
+                <span class="badge-label">username</span>
+                <input type="text" id="uname" class="form-control" placeholder="*Username must have 300 words/numbers">
+            </div>
+            
+
+
+
+            <div class="input-group-container">
+                <span class="badge-label">password</span> <input type="password" id="pwd" class="form-control" placeholder="*******">
+            </div>
+            
+            <div class="form-check form-switch d-inline-block text-start mb-3">
+                <input class="form-check-input" type="checkbox" id="Logged">
+                 <label class="form-check-label small" for="Logged">Stay logged in</label>
+                <div class="text-muted" style="font-size: 0.7rem;">session will stay active on this device. But will detonate on android.</div>
+            </div>
+
+            <p id="display" class="text-danger small"></p>
+
+            <div class="d-flex justify-content-center gap-2 mt-2">
+                <button type="button" id="loginBTN" class="btn btn-custom rounded-pill" onclick="authenticate()">Login</button>
+                <button type="reset" class="btn btn-light rounded-pill border">Cancel</button>
+            </div>
+            
+            <a href="#" class="d-block mt-3 small text-muted text-decoration-underline">Forget Password</a>
+        </form>
+    </div>
+
+    <script>
+
+
+
+        let attempt_counter = 0;
+        function authenticate(){
+            let username = document.getElementById("uname").value;
+            let pwd = document.getElementById("pwd").value;
+            let display = document.getElementById("display");
+            let btn = document.getElementById("loginBTN");
+            
+            if (attempt_counter < 3) {
+                if (username === "Benjamin Trump" && pwd === "IslandBoy_traffic") {
+                    alert("Welcome back." + username);
+                    window.location.href = "notebooks.html";
+                } else {
+                    attempt_counter++;
+                    display.innerHTML = "Incorrect username or password. Are you a criminal? " + attempt_counter + " of 3";
+                }
+            }
+            
+            if (attempt_counter >= 3) {
+                alert("Access denied. Account locked for 30 years. Contactact us to appeal here: Scambot@gmai.yahoo");
+                btn.disabled = true;
+            }
+        }
+    </script>
+</body>
+</html>
