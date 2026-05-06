@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q4 Skills Test</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:linear-gradient(to right,#0f172a,#1e293b);
+    font-family:Arial,sans-serif;
+    color:#e5e7eb;
+}
+
+body {
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    color: #e5e7eb;
+}
+
+.login {
+    background: #111827;
+    padding: 2rem;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 589px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.form-control {
+    background-color: #1e293b;
+    border: 1px solid #475569;
+    color: #e5e7eb;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.form-control:focus {
+    background-color: #1e293b;
+    color: white;
+    border-color: #38bdf8;
+    box-shadow: none;
+}
+
+.badge-label {
+    background: #0f172a;
+    color: #38bdf8;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    padding: 3px 10px;
+    display: inline-block;
+    margin-bottom: 5px;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.btn-custom {
+    background-color: #0ea5e9;
+    border: none;
+    color: white;
+    padding: 6px 24px;
+    border-radius: 999px;
+}
+
+.btn-custom:hover {
+    background-color: #0284c7;
+}
+
+.small {
+    color: #94a3b8 !important;
+}
+
+.form-check-label {
+    color: #cbd5e1;
+}
+a {
+    color: #38bdf8;
+}
+
+a:hover {
+    color: #60a5fa;
+}
+
+.dashboard{
+    display:none;
+    padding:20px;
+}
+
+.side{
+    background:#020617;
+    color:white;
+    min-height:100vh;
+    padding:20px;
+}
+
+.side a{
+    display:block;
+    color:#cbd5e1;
+    text-decoration:none;
+    padding:10px;
+    margin-bottom:5px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.side a:hover{
+    background:#1e293b;
+    color:#ffffff;
+}
+
+.card{
+    border-radius:15px;
+    background:#111827;
+    color:#f8fafc;
+    box-shadow:0 5px 12px rgba(0,0,0,.25);
+}
+
+.smalltxt{
+    font-size:14px;
+    color:#94a3b8;
+}
+
+.progress{
+    height:10px;
+    background:#334155;
+}
+
+.form-control{
+    background:#1e293b;
+    border:1px solid #475569;
+    color:white;
+}
+
+.form-control:focus{
+    background:#1e293b;
+    color:white;
+    border-color:#38bdf8;
+    box-shadow:none;
+}
+
+.form-check-label{
+    color:#cbd5e1;
+}
+
+.btn-info{
+    background:#0ea5e9;
+    border:none;
+}
+
+.btn-info:hover{
+    background:#0284c7;
+}
+
+.btn-secondary{
+    background:#475569;
+    border:none;
+}
+
+.btn-secondary:hover{
+    background:#334155;
+}
+
+.btn-success{
+    background:#22c55e;
+    border:none;
+}
+
+.btn-danger{
+    background:#ef4444;
+    border:none;
+}
+
+.btn-primary{
+    background:#6366f1;
+    border:none;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    color:#94a3b8;
+}
+
+#averageResult{
+    color:#38bdf8;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.card h4{
+    color:#ffffff;
+}
+
+.card p{
+    color:#e5e7eb;
+}
+
+input::placeholder{
+    color:#94a3b8 !important;
+    opacity:1;
+}
+
+label{
+    color:#f8fafc;
+}
+
+.subject-card{
+    height:180px;
+    border-radius:15px;
+    overflow:hidden;
+    cursor:pointer;
+    box-shadow:0 5px 12px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.subject-card:hover{
+    transform:scale(1.03);
+}
+
+.top-banner{
+    height:45%;
+}
+
+.bottom-info{
+    height:55%;
+    background:#1e293b;
+    padding:10px;
+    color:#e5e7eb;
+}
+
+.bottom-info h5{
+    margin:0;
+    color:white;
+}
+
+.bottom-info p{
+    margin:0;
+    font-size:13px;
+    color:#94a3b8;
+}
+
+.side{
+    background:#020617;
+    color:white;
+    position:fixed;
+    top:0;
+    left:0;
+    width:350px;     
+    height:100vh;
+    padding:20px;
+    overflow-y:auto;
+}
+
+
+        .sidebar {
+            background: #020617;
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 10px;
+            margin-bottom: 5px;
+            border-radius: 10px;
+            transition: .3s;
+        }
+
+        .sidebar a:hover {
+            background: #1e293b;
+            color: #ffffff;
+        }
+
+        hr {
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .sidebar h3,
+        .sidebar p,
+        .sidebar span {
+            margin: 0;
+        }
+
+        .sidebar p {
+            margin-top: 8px;
+            color: #cbd5e1;
+        }
+
+        .user-info {
+            margin-top: 20px;
+        }
+
+        .dashboard-header h2 {
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .section-note {
+            color: #94a3b8;
+        }
+
+        .post-card,
+        .calendar-card {
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .post-card {
+            padding: 24px;
+        }
+
+        .post-tag {
+            display: inline-block;
+            margin-bottom: 12px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(14, 165, 233, 0.12);
+            color: #38bdf8;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .post-card h4,
+        .calendar-card h4 {
+            color: #f8fafc;
+            margin-bottom: 12px;
+        }
+
+        .post-card p,
+        .calendar-card p,
+        .calendar-card h5 {
+            color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+
+        .post-date {
+            color: #94a3b8;
+            font-size: 10px;
+        }
+
+        .calendar-event {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+
+        .event-date {
+            min-width: 72px;
+            text-align: center;
+            padding: 12px 10px;
+            border-radius: 16px;
+            background: rgba(99, 102, 241, 0.12);
+        }
+
+        .event-month {
+            display: block;
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 10px;
+            color: #60a5fa;
+        }
+
+        .event-day {
+            display: block;
+            font-size: 15px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-top: 4px;
+        }
+
+        .calendar-link {
+            display: inline-block;
+            margin-top: 18px;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        #noteArea {
+    text-align: left;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="loginPage" class="login">
+
+<h1 class="fw-bold mb-4" style="color:#38bdf8;">Login</h1>
+
+<form class="user">
+
+<div class="input-group-container">
+    <span class="badge-label">username</span>
+    <p class="small text-muted mb-1">Must be at least 3 letters (A–Z only)</p>
+    <input type="text" id="uname" class="form-control" placeholder="Enter username here">
+</div>
+
+<div class="input-group-container">
+    <span class="badge-label">password</span>
+    <p class="small text-muted mb-1">Must be at least 4 characters</p>
+    <input type="password" id="pwd" class="form-control" placeholder="Enter password here">
+</div>
+
+<div class="form-check form-switch d-inline-block text-start mb-3">
+<input class="form-check-input" type="checkbox" onclick="togglePassword()">
+<label class="form-check-label small">Show Password</label>
+</div>
+
+<div class="form-check text-start mb-3">
+  <input class="form-check-input" type="checkbox" id="stayLoggedIn">
+  <label class="form-check-label small">Stay logged in</label>
+</div>
+
+<p id="display" class="text-danger small"></p>
+
+<div class="d-flex justify-content-center gap-2 mt-2">
+<button type="button" class="btn btn-custom rounded-pill" onclick="authenticate()">Login</button>
+<button type="button" class="btn btn-light rounded-pill border" onclick="clearForm()">Cancel</button>
+</div>
+
+</form>
+</div>
+
+
+<div id="dashboard" class="dashboard container-fluid">
+<div class="row">
+
+<div class="col-md-3 side">
+<h3>Portal</h3>
+
+<a href="#" onclick="showSection('dashboardSection')">Dashboard</a>
+<a href="#" onclick="showSection('notebooksPage')">Virtual Notebooks</a>
+<a href="#" onclick="showSection('notebookSection')">Virtual Notes</a>
+<a href="#" onclick="showSection('gradesSection')">Subject Grades</a>
+<a href="#" onclick="logout()">Logout</a>
+
+<hr>
+
+<p>Welcome, <span id="userDisplay"></span></p>
+<p id="todayDate"></p>
+</div>
+
+<div class="col-md-9" style="margin-left:350px;">
+
+<h1 class="mb-3" id="pageTitle">My Dashboard</h1>
+
+<div id="dashboardSection">
+
+        <div class="row">
+
+          <div class="col-md-8">
+            <div class="dashboard-header mb-4">
+              <h2>Announcements</h2>
+              <p class="section-note">Latest announcements, class updates, and activity highlights.</p>
+            </div>
+
+            <div class="post-card mb-4">
+              <div class="post-tag">Announcement</div>
+              <h4>Final Exams Schedule Released</h4>
+              <p>Final exams for high school are now scheduled. Review your subjects and prepare.</p>
+              <div class="post-date">Posted 1 hour ago</div>
+            </div>
+
+            <div class="post-card mb-4">
+              <div class="post-tag">Announcement</div>
+              <h4>Phones are now allowed!</h4>
+              <p>PHONES ARE NOW ALLOWED IN THE CAMPUS! PULL OUT YOUR PHONES RIGHT NOW!</p>
+              <div class="post-date">Posted just now</div>
+            </div>
+
+            <div class="post-card">
+              <div class="post-tag">Announcement</div>
+              <h4>Library orientation</h4>
+              <p>Library orientation on February 30. Please join.</p>
+              <div class="post-date">Posted 67 years ago</div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="calendar-card p-4 rounded-4">
+              <h4>School Calendar</h4>
+
+              <div class="calendar-event mt-4">
+                <div class="event-date">
+                  <span class="event-month">MAY</span>
+                  <span class="event-day">8</span>
+                </div>
+                <div>
+                  <h5>Final Exams</h5>
+                  <p>All Day</p>
+                </div>
+              </div>
+
+              <div class="calendar-event">
+                <div class="event-date">
+                  <span class="event-month">MAY</span>
+                  <span class="event-day">15</span>
+                </div>
+                <div>
+                  <h5>Baccalaureate Mass</h5>
+                  <p>All Day</p>
+                </div>
+              </div>
+
+              <a href="#" class="calendar-link">View more</a>
+            </div>
+          </div>
+
+</div>
+</div>
+
+<div class="row g-3">
+
+<div id="notebooksPage" style="display:none; padding:20px;">
+<div class="row g-4">
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#3b82f6;"></div>
+      <div class="bottom-info">
+        <h5>Math</h5>
+        <p>Teacher: Caleb Verba</p>
+        <p>cbverba@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#22c55e;"></div>
+      <div class="bottom-info">
+        <h5>Science</h5>
+        <p>Teacher: Jessica Mendaro</p>
+        <p>jmmendaro@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#ff4343;"></div>
+      <div class="bottom-info">
+        <h5>English</h5>
+        <p>Teacher: Kristen Avila</p>
+        <p>kaavila@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#ff6bfa;"></div>
+      <div class="bottom-info">
+        <h5>Filipino</h5>
+        <p>Teacher: Jemima Francisco</p>
+        <p>jsfrancisco@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#be8c00;"></div>
+      <div class="bottom-info">
+        <h5>Social Studies</h5>
+        <p>Teacher: Prinz Reynoso</p>
+        <p>psreynoso@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#8ba5fa;"></div>
+      <div class="bottom-info">
+        <h5>Values Education</h5>
+        <p>Teacher: Bernard Buntile</p>
+        <p>bpbuntile@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#bc7aff;"></div>
+      <div class="bottom-info">
+        <h5>ICT</h5>
+        <p>Teacher: Renn Santos</p>
+        <p>rssantos@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#67e8ff;"></div>
+      <div class="bottom-info">
+        <h5>Music & Arts</h5>
+        <p>Teacher: Denver Martin</p>
+        <p>drmartin@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#ffd15e;"></div>
+      <div class="bottom-info">
+        <h5>PE</h5>
+        <p>Teacher: Alfred Cases</p>
+        <p>acases@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+   <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#ffa5f9;"></div>
+      <div class="bottom-info">
+        <h5>TLE</h5>
+        <p>Teacher: Hannah Del Barrio</p>
+        <p>hdelbarrio@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#9ca3af;"></div>
+      <div class="bottom-info">
+        <h5>L.T</h5>
+        <p>Teacher: Kate Manodon</p>
+        <p>kpmanodon@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-6 col-md-3">
+    <div class="subject-card">
+      <div class="top-banner" style="background:#accfff;"></div>
+      <div class="bottom-info">
+        <h5>Homeroom</h5>
+        <p>Teacher: Hannah Del Barrio</p>
+        <p>fv9emerald26@obmontessori.edu.ph</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card p-3 mt-4">
+<h4>Announcements</h4>
+<p>No classes on Friday: May 1, 2026</p>
+<p>Submit ICT homework due on May 8, 2026.</p>
+<p>Science and Social Studies Quiz on Monday. </p>
+</div>
+
+</div>
+</div>
+
+
+<div id="notebookSection" style="display:none;">
+
+<div class="card p-4 mb-3 shadow-sm border-0 text-white" style="background:#0f172a;">
+  <h4 class="mb-4 fw-bold">Teachers</h4>
+
+  <div class="row g-4 small">
+
+    <div class="col-12 col-md-6">
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Math</span>
+        <span class="fw-semibold">Caleb Verba</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Science</span>
+        <span class="fw-semibold">Jessica Mendaro</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">English</span>
+        <span class="fw-semibold">Kristen Avila</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Filipino</span>
+        <span class="fw-semibold">Jemima Francisco</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Social Studies</span>
+        <span class="fw-semibold">Prinz Reynoso</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Values Education</span>
+        <span class="fw-semibold">Bernard Buntile</span>
+      </div>
+
+    </div>
+
+    <div class="col-12 col-md-6">
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">ICT</span>
+        <span class="fw-semibold">Renn Santos</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Music & Arts</span>
+        <span class="fw-semibold">Denver Martin</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">TLE</span>
+        <span class="fw-semibold">Hannah Del Barrio</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">L.T</span>
+        <span class="fw-semibold">Kate Manodon</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">PE & Health</span>
+        <span class="fw-semibold">Alfred Cases</span>
+      </div>
+
+      <div class="d-flex justify-content-between py-2 border-bottom border-secondary">
+        <span style="color:#cbd5e1;">Homeroom</span>
+        <span class="fw-semibold">Hannah Del Barrio</span>
+      </div>
+      
+
+    </div>
+
+  </div>
+  
+</div>
+
+<button class="btn btn-info m-1" onclick="openSubject('Math')">Math</button>
+<button class="btn btn-info m-1" onclick="openSubject('Science')">Science</button>
+<button class="btn btn-info m-1" onclick="openSubject('English')">English</button>
+<button class="btn btn-info m-1" onclick="openSubject('Filipino')">Filipino</button>
+<button class="btn btn-info m-1" onclick="openSubject('Social Studies')">Social Studies</button>
+<button class="btn btn-info m-1" onclick="openSubject('Values Education')">Values</button>
+<button class="btn btn-info m-1" onclick="openSubject('ICT')">ICT</button>
+<button class="btn btn-info m-1" onclick="openSubject('Music & Arts')">Music & Arts</button>
+<button class="btn btn-info m-1" onclick="openSubject('PE')">PE</button>
+<button class="btn btn-info m-1" onclick="openSubject('TLE')">T.L.E</button>
+<button class="btn btn-info m-1" onclick="openSubject('LT')">L.T</button>
+
+<div class="card p-3 mt-3">
+<h4 id="subjectTitle">Select a subject</h4>
+<textarea id="noteArea" class="form-control" rows="8"></textarea>
+<button class="btn btn-success mt-2" onclick="saveNote()">Save</button>
+</div>
+
+<div class="card p-3 mt-4">
+<h4>To-Do List</h4>
+<input type="text" id="taskInput" class="form-control">
+<button class="btn btn-success mt-2" onclick="addTask()">Add Task</button>
+<button class="btn btn-danger mt-2" onclick="clearTasks()">Clear Tasks</button>
+<ul id="taskList" class="mt-2"></ul>
+</div>
+
+</div>
+
+
+<div id="gradesSection" style="display:none; padding:20px;">
+  <div class="row g-3">
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Math</h5><p class="smalltxt">Grade: 100</p>
+<div class="progress"><div class="progress-bar bg-success" style="width:100%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Science</h5><p class="smalltxt">Grade: 98</p>
+<div class="progress"><div class="progress-bar bg-success" style="width:98%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>English</h5><p class="smalltxt">Grade: 95</p>
+<div class="progress"><div class="progress-bar bg-primary" style="width:95%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Filipino</h5><p class="smalltxt">Grade: 97</p>
+<div class="progress"><div class="progress-bar bg-primary" style="width:97%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Social Studies</h5><p class="smalltxt">Grade: 96</p>
+<div class="progress"><div class="progress-bar bg-primary" style="width:96%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Values Education</h5><p class="smalltxt">Grade: 99</p>
+<div class="progress"><div class="progress-bar bg-success" style="width:99%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>I.C.T</h5><p class="smalltxt">Grade: 84</p>
+<div class="progress">
+<div class="progress-bar bg-danger" style="width:84%"></div>
+</div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Music & Arts</h5><p class="smalltxt">Grade: 87</p>
+<div class="progress">
+<div class="progress-bar bg-warning" style="width:87%"></div>
+</div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>PE</h5><p class="smalltxt">Grade: 100</p>
+<div class="progress"><div class="progress-bar bg-success" style="width:100%"></div></div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>T.L.E</h5><p class="smalltxt">Grade: 89</p>
+<div class="progress">
+<div class="progress-bar bg-warning" style="width:89%"></div>
+</div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>L.T</h5><p class="smalltxt">Grade: 94</p>
+<div class="progress">
+<div class="progress-bar bg-info" style="width:94%"></div>
+</div>
+</div></div>
+
+<div class="col-md-4"><div class="card p-3">
+<h5>Homeroom</h5><p class="smalltxt">Adviser: Ms. Del Barrio</p>
+<div class="progress">
+<div class="progress-bar bg-secondary" style="width:100%"></div>
+</div>
+</div></div>
+
+<div class="card p-3 mt-4">
+<h4>Grade Average Calculator</h4>
+
+<input type="number" id="g1" class="form-control mb-2" placeholder="Math">
+<input type="number" id="g2" class="form-control mb-2" placeholder="Science">
+<input type="number" id="g3" class="form-control mb-2" placeholder="English">
+<input type="number" id="g4" class="form-control mb-2" placeholder="Filipino">
+<input type="number" id="g5" class="form-control mb-2" placeholder="Social Studies">
+<input type="number" id="g6" class="form-control mb-2" placeholder="Values Education">
+<input type="number" id="g7" class="form-control mb-2" placeholder="ICT">
+<input type="number" id="g8" class="form-control mb-2" placeholder="Music & Arts">
+<input type="number" id="g9" class="form-control mb-2" placeholder="T.L.E">
+<input type="number" id="g10" class="form-control mb-2" placeholder="L.T">
+
+<button class="btn btn-primary" onclick="computeAverage()">Compute</button>
+
+<p>Average: <span id="averageResult">0</span></p>
+</div>
+
+  </div>
+</div>
+
+<footer>
+Q4ICT9Emerald- 9Emerald
+</footer>
+
+
+<script>
+function id(x){
+    return document.getElementById(x);
+}
+
+function togglePassword(){
+    const pwd = id("pwd");
+    pwd.type = pwd.type === "password" ? "text" : "password";
+}
+
+let attempts = 0;
+let locked = false;
+
+function authenticate(){
+
+    if(locked){
+        id("display").innerHTML = "Access Denied. Login disabled.";
+        return;
+    }
+
+    let user = id("uname").value.trim();
+    let pass = id("pwd").value;
+
+    if(!/^[A-Za-z]{3,}$/.test(user) || pass.length < 4){
+
+    attempts++;
+
+    if(attempts >= 3){
+        locked = true;
+
+        id("uname").disabled = true;
+        id("pwd").disabled = true;
+
+        document.querySelectorAll("#loginPage button").forEach(btn=>{
+            btn.disabled = true;
+        });
+
+        id("display").innerHTML = "WARNING: Maximum login attempts reached. Contact us to appeal at: Scambot@gmail.yahoo";
+        return;
+    }
+
+    id("display").innerHTML =
+        "Invalid login. Attempts left: " + (3 - attempts);
+    return;
+}
+
+    attempts = 0;
+
+    id("loginPage").style.display = "none";
+    id("dashboard").style.display = "block";
+    id("userDisplay").innerHTML = user;
+  id("todayDate").innerHTML =
+    new Intl.DateTimeFormat('en-US', {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+    }).format(new Date());
+
+    if (id("stayLoggedIn").checked) {
+        localStorage.setItem("loggedInUser", user);
+    } else {
+        sessionStorage.setItem("loggedInUser", user);
+    }
+
+    showSection("dashboardSection");
+}
+
+function checkLogin(){
+
+    const savedUser =
+        localStorage.getItem("loggedInUser") ||
+        sessionStorage.getItem("loggedInUser");
+
+    if(savedUser){
+        id("loginPage").style.display = "none";
+        id("dashboard").style.display = "block";
+        id("userDisplay").innerHTML = savedUser;
+        id("todayDate").innerHTML = new Date().toDateString();
+
+        showSection("dashboardSection");
+    }
+}
+
+document.addEventListener("DOMContentLoaded", checkLogin);
+
+function logout(){
+    if(confirm("Logout account?")){
+
+        localStorage.removeItem("loggedInUser");
+        sessionStorage.removeItem("loggedInUser");
+
+        id("dashboard").style.display = "none";
+        id("loginPage").style.display = "block";
+
+        clearForm();
+    }
+}
+
+function clearForm(){
+    id("uname").value = "";
+    id("pwd").value = "";
+    id("display").innerHTML = "";
+}
+
+function addTask(){
+
+    let task = id("taskInput").value;
+
+    if(task.trim() !== ""){
+        id("taskList").innerHTML += "<li>" + task + "</li>";
+        id("taskInput").value = "";
+    }
+}
+
+function clearTasks(){
+    id("taskList").innerHTML = "";
+}
+
+function computeAverage(){
+
+    let total = 0;
+    let count = 10;
+
+    for(let i = 1; i <= 10; i++){
+        total += Number(id("g"+i).value) || 0;
+    }
+
+    id("averageResult").innerHTML = (total / count).toFixed(2);
+}
+
+function showSection(section){
+
+    const sections = [
+        "dashboardSection",
+        "notebookSection",
+        "notebooksPage",
+        "gradesSection"
+    ];
+
+    sections.forEach(sec => {
+        const el = id(sec);
+        if(el) el.style.display = "none";
+    });
+
+    const target = id(section);
+    if(target) target.style.display = "block";
+
+    const titles = {
+        dashboardSection: "My Dashboard",
+        notebookSection: "Virtual Notes",
+        notebooksPage: "Virtual Notebooks",
+        gradesSection: "Subject Grades"
+    };
+
+    id("pageTitle").innerHTML = titles[section] || "Dashboard";
+}
+
+let currentSubject = "";
+
+function openSubject(subject){
+    currentSubject = subject;
+    id("subjectTitle").innerHTML = subject + " Notebook";
+    id("noteArea").value =
+        localStorage.getItem("note_" + subject) || "";
+}
+
+function saveNote(){
+
+    if(!currentSubject){
+        alert("Select a subject first!");
+        return;
+    }
+
+    localStorage.setItem(
+        "note_" + currentSubject,
+        id("noteArea").value
+    );
+
+    alert("Note saved!");
+}
+
+function openSubjectFromPage(subject){
+    showSection('notebookSection');
+    openSubject(subject);
+}
+
+</script>
+
+</body>
+</html>
